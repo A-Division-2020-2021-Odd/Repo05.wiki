@@ -4,7 +4,7 @@
 
 
 
-# Introduction on Gardening bot 
+# Introduction to Gardening bot 
 
 1. Gardening bots are a mechatronic device used to look after a gardens and take care of the gardens.
 2. These robots are designed to replace human labor.
