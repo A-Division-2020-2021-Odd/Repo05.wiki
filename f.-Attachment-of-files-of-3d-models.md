@@ -15,3 +15,11 @@ ii. Covering Hole Unit:
 
 [Water Dispensing Unit.zip](https://github.com/A-Division-2020-2021-Odd/Repo05/files/6275384/Water.Dispensing.Unit.zip)
 
+4.Movement:
+
+[Movement.zip](https://github.com/A-Division-2020-2021-Odd/Repo05/files/6276923/Movement.zip)
+
+5.Final Assembly:
+
+[Final Assembly.zip](https://github.com/A-Division-2020-2021-Odd/Repo05/files/6276900/Final.Assembly.zip)
+
